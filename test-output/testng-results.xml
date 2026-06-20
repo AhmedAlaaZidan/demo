@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-13T22:30:56 EET" name="Default suite" finished-at="2026-04-13T22:31:15 EET" duration-ms="18964">
+    <groups>
+      <group name="ErrorHandling">
+        <method signature="SubmitOrderTest.submitOrder(java.util.HashMap)[pri:0, instance:Zidan.tests.SubmitOrderTest@1725dc0f]" name="submitOrder" class="Zidan.tests.SubmitOrderTest"/>
+      </group> <!-- ErrorHandling -->
+    </groups>
+    <test started-at="2026-04-13T22:30:56 EET" name="Default test" finished-at="2026-04-13T22:31:15 EET" duration-ms="18964">
+      <class name="Zidan.tests.SubmitOrderTest">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:Zidan.tests.SubmitOrderTest@1725dc0f]" started-at="2026-04-13T22:30:57 EET" name="launchApplication" finished-at="2026-04-13T22:31:00 EET" duration-ms="3409" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:Zidan.tests.SubmitOrderTest@1725dc0f]" started-at="2026-04-13T22:31:00 EET" name="submitOrder" data-provider="getData" finished-at="2026-04-13T22:31:04 EET" duration-ms="4019" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Aa123456++, email=alaa@ahmed.com, productName=ZARA COAT 3}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="closeTheBrowser()[pri:0, instance:Zidan.tests.SubmitOrderTest@1725dc0f]" started-at="2026-04-13T22:31:04 EET" name="closeTheBrowser" finished-at="2026-04-13T22:31:04 EET" duration-ms="91" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeTheBrowser -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:Zidan.tests.SubmitOrderTest@1725dc0f]" started-at="2026-04-13T22:31:04 EET" name="launchApplication" finished-at="2026-04-13T22:31:07 EET" duration-ms="2791" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:Zidan.tests.SubmitOrderTest@1725dc0f]" started-at="2026-04-13T22:31:07 EET" name="submitOrder" data-provider="getData" finished-at="2026-04-13T22:31:10 EET" duration-ms="3475" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Aa123456++, email=zidan@ahmed.com, productName=IPHONE 13 PRO}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="closeTheBrowser()[pri:0, instance:Zidan.tests.SubmitOrderTest@1725dc0f]" started-at="2026-04-13T22:31:10 EET" name="closeTheBrowser" finished-at="2026-04-13T22:31:11 EET" duration-ms="90" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeTheBrowser -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:Zidan.tests.SubmitOrderTest@1725dc0f]" started-at="2026-04-13T22:31:11 EET" name="launchApplication" finished-at="2026-04-13T22:31:14 EET" duration-ms="3767" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="orderHistoryTest()[pri:0, instance:Zidan.tests.SubmitOrderTest@1725dc0f]" started-at="2026-04-13T22:31:14 EET" name="orderHistoryTest" finished-at="2026-04-13T22:31:15 EET" depends-on-methods="Zidan.tests.SubmitOrderTest.submitOrder" duration-ms="979" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- orderHistoryTest -->
+        <test-method is-config="true" signature="closeTheBrowser()[pri:0, instance:Zidan.tests.SubmitOrderTest@1725dc0f]" started-at="2026-04-13T22:31:15 EET" name="closeTheBrowser" finished-at="2026-04-13T22:31:15 EET" duration-ms="85" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeTheBrowser -->
+      </class> <!-- Zidan.tests.SubmitOrderTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
